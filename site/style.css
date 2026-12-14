@@ -1,5 +1,5 @@
 :root {
-  --bg: #f5f7fb;
+  --bg: #ffffff;
   --surface: #ffffff;
   --text: #172033;
   --muted: #5d6a82;
@@ -16,7 +16,7 @@
   --soon-soft: #fdf0d9;
 
   color-scheme: light;
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 /* Dark colors apply when chosen in the header, or by default ("auto") when
@@ -206,7 +206,7 @@ code {
 .segmented {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: 6px;
   display: inline-flex;
   margin: 0;
   min-width: 0;
@@ -215,7 +215,7 @@ code {
 
 .segmented label {
   align-items: center;
-  border-radius: 999px;
+  border-radius: 4px;
   color: var(--muted);
   cursor: pointer;
   display: inline-flex;
@@ -294,8 +294,8 @@ code {
 }
 
 .intro h1 {
-  font-size: clamp(2rem, 5vw, 3rem);
-  margin: 1rem 0 0.5rem;
+  font-size: 1.6rem;
+  margin: 0.5rem 0 0.25rem;
 }
 
 .intro p {
@@ -406,16 +406,13 @@ code {
 /* One vertical stack of groups. No wrapping: with a max-height, a wrapping
    column flexbox spills groups into new columns and scrolls sideways. */
 .filters {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 0.9rem;
   display: flex;
   flex-direction: column;
   margin: 0;
   max-height: calc(100vh - 8rem);
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 0.6rem 1rem;
+  padding: 0;
 }
 
 .filter-group {
@@ -446,27 +443,22 @@ code {
 }
 
 .filter-label {
-  color: var(--muted);
-  font-size: 0.8rem;
+  font-size: 0.95rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 .pill {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: 3px;
   cursor: pointer;
   display: block;
   font-size: 0.9rem;
   line-height: 1.2;
-  padding: 0.4rem 0.9rem;
+  padding: 0.3rem 0.5rem;
   position: relative;
 }
 
 .pill:hover {
-  border-color: var(--accent);
+  text-decoration: underline;
 }
 
 .pill input {
@@ -476,9 +468,9 @@ code {
 }
 
 .pill:has(input:checked) {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #fff;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
 }
 
 .pill:has(input:focus-visible) {
@@ -509,7 +501,7 @@ code {
 
 .map-wrap #map {
   border: 1px solid var(--border);
-  border-radius: 0.9rem;
+  border-radius: 6px;
   height: min(70vh, 640px);
   /* Leaflet's controls use z-index 1000; keep them below the sticky bars. */
   isolation: isolate;
@@ -527,25 +519,21 @@ code {
 }
 
 .count {
-  background: var(--accent-soft);
-  border-radius: 999px;
-  color: var(--accent);
-  font-size: 0.85rem;
-  padding: 0.15rem 0.6rem;
+  color: var(--muted);
+  font-size: 1rem;
+  font-weight: 400;
 }
 
 .grid {
   align-items: start;
   display: grid;
-  gap: 1rem;
+  gap: 0 2rem;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
 }
 
 .card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 0.9rem;
-  padding: 1rem 1.1rem;
+  border-top: 1px solid var(--border);
+  padding: 1rem 0 1.1rem;
   min-width: 0;
 }
 
@@ -674,7 +662,7 @@ code {
 
 .payments li {
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: 3px;
   color: var(--muted);
   font-size: 0.78rem;
   padding: 0.1rem 0.55rem;
@@ -814,8 +802,10 @@ th {
 
   /* Opened from the pinned bar, the panel scrolls inside the screen. */
   .filters {
-    border-radius: 0.75rem;
-    box-shadow: 0 8px 24px rgb(0 0 0 / 0.18);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    box-shadow: 0 6px 16px rgb(0 0 0 / 0.12);
     margin-bottom: 0.6rem;
     max-height: calc(100dvh - 5rem);
     padding: 0.5rem 0.85rem 0.75rem;
@@ -829,6 +819,7 @@ th {
 
   .pill {
     align-items: center;
+    border: 1px solid var(--border);
     display: inline-flex;
     min-height: 2.5rem;
     padding: 0.5rem 0.9rem;
@@ -844,13 +835,12 @@ th {
   }
 
   .grid {
-    gap: 0.75rem;
+    gap: 0;
     grid-template-columns: 1fr;
   }
 
   .card {
-    border-radius: 0.75rem;
-    padding: 0.9rem;
+    padding: 0.9rem 0;
   }
 
   .card h3 {
@@ -862,7 +852,7 @@ th {
   }
 
   .map-wrap #map {
-    border-radius: 0.75rem;
+    border-radius: 6px;
     height: min(62vh, 30rem);
   }
 }
@@ -919,7 +909,7 @@ th {
 .notice-button {
   background: var(--soon);
   border: 0;
-  border-radius: 999px;
+  border-radius: 4px;
   color: var(--surface);
   cursor: pointer;
   font: inherit;
