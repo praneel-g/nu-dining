@@ -135,8 +135,8 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
-      "hours_checked_on": "2026-12-13",
+      "hours_source": "vendor website (schema.org data)",
+      "hours_checked_on": "2026-12-17",
       "status": null,
       "url": "http://www.bostonshawarma.net/",
       "menu_url": "http://www.bostonshawarma.net/menu"
@@ -773,7 +773,7 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "OpenStreetMap",
+      "hours_source": "OpenStreetMap, kept from a previous scrape",
       "hours_checked_on": "2026-12-17",
       "status": null,
       "url": "https://www.panerabread.com/en-us/home.html",
@@ -846,7 +846,7 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "OpenStreetMap",
+      "hours_source": "OpenStreetMap, kept from a previous scrape",
       "hours_checked_on": "2026-12-17",
       "status": null,
       "url": null,
@@ -1019,7 +1019,7 @@
           "10:00-21:00"
         ],
         "Wednesday": [
-          "10:00-21:00"
+          "09:00-15:00"
         ],
         "Thursday": [
           "10:00-21:00"
@@ -1035,8 +1035,8 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
-      "hours_checked_on": "2026-12-16",
+      "hours_source": "vendor website (schema.org data)",
+      "hours_checked_on": "2026-12-17",
       "status": null,
       "url": "https://www.sproutboston.com/",
       "menu_url": "https://www.sproutboston.com/menu"
@@ -1450,8 +1450,8 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
-      "hours_checked_on": "2026-12-13",
+      "hours_source": "vendor website (schema.org data)",
+      "hours_checked_on": "2026-12-17",
       "status": null,
       "url": "http://www.bostonuhop.com/",
       "menu_url": "http://www.bostonuhop.com/menu"
@@ -1538,7 +1538,7 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "OpenStreetMap",
+      "hours_source": "OpenStreetMap, kept from a previous scrape",
       "hours_checked_on": "2026-12-17",
       "status": null,
       "url": "http://www.cvs.com/",
