@@ -135,7 +135,7 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data)",
+      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
       "hours_checked_on": "2026-12-18",
       "status": null,
       "url": "http://www.bostonshawarma.net/",
@@ -770,7 +770,7 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "OpenStreetMap",
+      "hours_source": "OpenStreetMap, kept from a previous scrape",
       "hours_checked_on": "2026-12-18",
       "status": null,
       "url": "https://www.panerabread.com/en-us/home.html",
@@ -841,7 +841,7 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "OpenStreetMap",
+      "hours_source": "OpenStreetMap, kept from a previous scrape",
       "hours_checked_on": "2026-12-18",
       "status": null,
       "url": null,
@@ -1016,9 +1016,7 @@
         "Wednesday": [
           "09:00-15:00"
         ],
-        "Thursday": [
-          "10:00-21:00"
-        ],
+        "Thursday": [],
         "Friday": [
           "10:00-21:00"
         ],
@@ -1201,7 +1199,7 @@
           "07:00-18:00"
         ],
         "Thursday": [
-          "07:00-18:00"
+          "07:00-16:00"
         ],
         "Friday": [
           "07:00-18:00"
@@ -1218,7 +1216,7 @@
         "Monday: 7AM-6PM",
         "Tuesday: 7AM-6PM",
         "Wednesday: 7AM-6PM",
-        "Thursday: 7AM-6PM",
+        "Thursday: 7AM-4PM",
         "Friday: 7AM-6PM",
         "Saturday: 7AM-6PM"
       ],
@@ -1445,7 +1443,7 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data)",
+      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
       "hours_checked_on": "2026-12-18",
       "status": null,
       "url": "http://www.bostonuhop.com/",
@@ -1533,7 +1531,7 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "OpenStreetMap",
+      "hours_source": "OpenStreetMap, kept from a previous scrape",
       "hours_checked_on": "2026-12-18",
       "status": null,
       "url": "http://www.cvs.com/",
