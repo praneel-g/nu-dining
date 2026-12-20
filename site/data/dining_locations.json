@@ -132,7 +132,7 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data)",
+      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
       "hours_checked_on": "2026-12-20",
       "status": null,
       "url": "http://www.bostonshawarma.net/",
@@ -991,9 +991,7 @@
         ],
         "Thursday": [],
         "Friday": [],
-        "Saturday": [
-          "10:00-21:00"
-        ],
+        "Saturday": [],
         "Sunday": [
           "10:00-21:00"
         ]
@@ -1168,7 +1166,7 @@
         ],
         "Friday": [],
         "Saturday": [
-          "07:00-18:00"
+          "08:00-16:00"
         ],
         "Sunday": [
           "08:00-18:00"
@@ -1180,7 +1178,7 @@
         "Tuesday: 7AM-6PM",
         "Wednesday: 7AM-6PM",
         "Thursday: 7AM-4PM",
-        "Saturday: 7AM-6PM"
+        "Saturday: 8AM-4PM"
       ],
       "hours_source": "vendor website (page text)",
       "hours_checked_on": "2026-12-20",
@@ -1397,7 +1395,7 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data)",
+      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
       "hours_checked_on": "2026-12-20",
       "status": null,
       "url": "http://www.bostonuhop.com/",
