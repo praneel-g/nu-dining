@@ -1399,7 +1399,7 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data)",
+      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
       "hours_checked_on": "2026-12-21",
       "status": null,
       "url": "http://www.bostonuhop.com/",
