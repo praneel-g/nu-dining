@@ -135,7 +135,7 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data)",
+      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
       "hours_checked_on": "2026-12-24",
       "status": null,
       "url": "http://www.bostonshawarma.net/",
@@ -1021,7 +1021,7 @@
         "Sunday": []
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data)",
+      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
       "hours_checked_on": "2026-12-24",
       "status": null,
       "url": "https://www.sproutboston.com/",
@@ -1433,7 +1433,7 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data)",
+      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
       "hours_checked_on": "2026-12-24",
       "status": null,
       "url": "http://www.bostonuhop.com/",
