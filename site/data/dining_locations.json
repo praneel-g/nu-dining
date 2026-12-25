@@ -135,8 +135,8 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
-      "hours_checked_on": "2026-12-24",
+      "hours_source": "vendor website (schema.org data)",
+      "hours_checked_on": "2026-12-25",
       "status": null,
       "url": "http://www.bostonshawarma.net/",
       "menu_url": "http://www.bostonshawarma.net/menu"
@@ -1399,9 +1399,7 @@
       "payment": [
         "dining_dollars"
       ],
-      "hours": [
-        "10:30-00:30"
-      ],
+      "hours": [],
       "weekly_hours": {
         "Monday": [
           "10:30-00:30"
@@ -1412,12 +1410,8 @@
         "Wednesday": [
           "10:30-00:30"
         ],
-        "Thursday": [
-          "10:30-00:30"
-        ],
-        "Friday": [
-          "10:30-00:30"
-        ],
+        "Thursday": [],
+        "Friday": [],
         "Saturday": [
           "10:30-00:30"
         ],
@@ -1426,8 +1420,8 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
-      "hours_checked_on": "2026-12-24",
+      "hours_source": "vendor website (schema.org data)",
+      "hours_checked_on": "2026-12-25",
       "status": null,
       "url": "http://www.bostonuhop.com/",
       "menu_url": "http://www.bostonuhop.com/menu"
