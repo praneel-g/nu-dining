@@ -61,29 +61,38 @@
         "dining_dollars"
       ],
       "hours": [
+        "11:00-15:00",
         "16:00-21:00"
       ],
       "weekly_hours": {
         "Monday": [],
         "Tuesday": [
-          "12:00-21:00"
+          "11:00-15:00",
+          "16:00-21:00"
         ],
         "Wednesday": [
-          "12:00-21:00"
+          "11:00-15:00",
+          "16:00-21:00"
         ],
         "Thursday": [
-          "12:00-21:00"
+          "11:00-15:00",
+          "16:00-21:00"
         ],
         "Friday": [
-          "12:00-21:00"
+          "11:00-15:00",
+          "16:00-21:00"
         ],
         "Saturday": [
+          "11:00-15:00",
           "16:00-21:00"
         ],
         "Sunday": []
       },
-      "hours_text": null,
-      "hours_source": "OpenStreetMap",
+      "hours_text": [
+        "Tue-Sat : 11 AM-3 PM, 4-9 PM",
+        "Sun-Mon : Closed"
+      ],
+      "hours_source": "vendor website (page text)",
       "hours_checked_on": "2027-01-02",
       "status": null,
       "url": "http://www.bangkok-pinto.com/",
@@ -126,8 +135,8 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
-      "hours_checked_on": "2026-12-28",
+      "hours_source": "vendor website (schema.org data)",
+      "hours_checked_on": "2027-01-02",
       "status": null,
       "url": "http://www.bostonshawarma.net/",
       "menu_url": "http://www.bostonshawarma.net/menu"
@@ -364,8 +373,8 @@
       "hours_text": [
         "Open Daily 8 am - 3 am"
       ],
-      "hours_source": "vendor website (page text), kept from a previous scrape",
-      "hours_checked_on": "2027-01-01",
+      "hours_source": "vendor website (page text)",
+      "hours_checked_on": "2027-01-02",
       "status": null,
       "url": "https://www.eljefestaqueria.com/",
       "menu_url": "https://eljefestaqueria.com/menu/"
@@ -1048,8 +1057,8 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
-      "hours_checked_on": "2027-01-01",
+      "hours_source": "vendor website (schema.org data)",
+      "hours_checked_on": "2027-01-02",
       "status": null,
       "url": "https://www.sproutboston.com/",
       "menu_url": "https://www.sproutboston.com/menu"
@@ -1217,7 +1226,7 @@
           "07:00-19:00"
         ],
         "Friday": [
-          "08:00-16:00"
+          "07:00-19:00"
         ],
         "Saturday": [
           "08:00-16:00"
@@ -1232,11 +1241,11 @@
         "Tuesday: 7AM-7PM",
         "Wednesday: 7AM-7PM",
         "Thursday: 7AM-7PM",
-        "Friday: 8AM-4PM",
+        "Friday: 7AM-7PM",
         "Saturday: 8AM-4PM"
       ],
-      "hours_source": "vendor website (page text), kept from a previous scrape",
-      "hours_checked_on": "2027-01-01",
+      "hours_source": "vendor website (page text)",
+      "hours_checked_on": "2027-01-02",
       "status": null,
       "url": "https://tattebakery.com/menus/",
       "menu_url": "https://tattebakery.com/menus/"
@@ -1281,8 +1290,8 @@
         "Mon–Fri: 11:00 AM – 11:00 PM",
         "Sat–Sun: 12:00 PM – 11:00 PM"
       ],
-      "hours_source": "vendor website (page text), kept from a previous scrape",
-      "hours_checked_on": "2027-01-01",
+      "hours_source": "vendor website (page text)",
+      "hours_checked_on": "2027-01-02",
       "status": null,
       "url": "https://www.teadocafe.com/",
       "menu_url": null
@@ -1444,8 +1453,12 @@
         "Wednesday": [
           "10:30-00:30"
         ],
-        "Thursday": [],
-        "Friday": [],
+        "Thursday": [
+          "10:30-00:30"
+        ],
+        "Friday": [
+          "10:30-00:30"
+        ],
         "Saturday": [
           "10:30-00:30"
         ],
@@ -1454,8 +1467,8 @@
         ]
       },
       "hours_text": null,
-      "hours_source": "vendor website (schema.org data), kept from a previous scrape",
-      "hours_checked_on": "2026-12-28",
+      "hours_source": "vendor website (schema.org data)",
+      "hours_checked_on": "2027-01-02",
       "status": null,
       "url": "http://www.bostonuhop.com/",
       "menu_url": "http://www.bostonuhop.com/menu"
@@ -1636,8 +1649,8 @@
         "Friday: 09:00am - 9:00pm",
         "Saturday: 09:00am - 09:00am"
       ],
-      "hours_source": "vendor website (page text), kept from a previous scrape",
-      "hours_checked_on": "2027-01-01",
+      "hours_source": "vendor website (page text)",
+      "hours_checked_on": "2027-01-02",
       "status": null,
       "url": "https://www.hmart.com/store/brookline-ma-02446/3ad29903-231d-49b9-8ff2-d4b588c12256?has_food_court=true&message=",
       "menu_url": null
@@ -1707,8 +1720,16 @@
           "07:00-23:00"
         ]
       },
-      "hours_text": null,
-      "hours_source": "OpenStreetMap",
+      "hours_text": [
+        "Saturday: 7:00 AM - 11:00 PM",
+        "Sunday: 7:00 AM - 11:00 PM",
+        "Monday: 7:00 AM - 11:00 PM",
+        "Tuesday: 7:00 AM - 11:00 PM",
+        "Wednesday: 7:00 AM - 11:00 PM",
+        "Thursday: 7:00 AM - 11:00 PM",
+        "Friday: 7:00 AM - 11:00 PM"
+      ],
+      "hours_source": "vendor website (page text)",
       "hours_checked_on": "2027-01-02",
       "status": null,
       "url": "https://local.starmarket.com/ma/boston/53-huntington-ave.html",
@@ -1857,8 +1878,8 @@
       "hours_text": [
         "7AM - 1AM"
       ],
-      "hours_source": "vendor website (page text), kept from a previous scrape",
-      "hours_checked_on": "2027-01-01",
+      "hours_source": "vendor website (page text)",
+      "hours_checked_on": "2027-01-02",
       "status": null,
       "url": "https://www.wollastonsmarket.com/",
       "menu_url": null
@@ -1902,8 +1923,8 @@
       "hours_text": [
         "7AM - 12AM"
       ],
-      "hours_source": "vendor website (page text), kept from a previous scrape",
-      "hours_checked_on": "2027-01-01",
+      "hours_source": "vendor website (page text)",
+      "hours_checked_on": "2027-01-02",
       "status": null,
       "url": "https://www.wollastonsmarket.com/",
       "menu_url": null
